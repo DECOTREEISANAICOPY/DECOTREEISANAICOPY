@@ -27,6 +27,7 @@ sighh I'm sorry, ok? I REALLY promise I won't do it again. I sometimes make mist
 <img width="440" src="https://github.com/user-attachments/assets/364eb355-bc84-4d61-8031-40f1ba3d14fa" />
 
 
-<img src="https://file.garden/asK8R4fOscgWTCmj/karinproof.png" width="310"> 
+<img src="https://file.garden/asK8R4fOscgWTCmj/karinproof.png" width="300"> 
 
-Proof of them using another identity: <img src="https://file.garden/asK8R4fOscgWTCmj/Screenshot%202026-10-20%20at%207.21.24%E2%80%AFAM.png" width="200"/>
+Proof of them using another identity: <img src="https://file.garden/asK8R4fOscgWTCmj/Screenshot%202026-10-20%20at%207.21.24%E2%80%AFAM.png" width="200"/> <img width="150" src="https://github.com/user-attachments/assets/0440ada6-0de2-4f40-8baf-97bbaeebb01f" /> <img width="150" src="https://file.garden/asK8R4fOscgWTCmj/Screenshot%202026-10-20%20at%207.31.23%E2%80%AFAM.png"/>
+
