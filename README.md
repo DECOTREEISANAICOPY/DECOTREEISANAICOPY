@@ -23,3 +23,10 @@
 
 <sub>DNI to anyone whos friends w/ Pupycorn, i AM THE MINOR FRIEND THEY HAD A CRUSH ON AND ADMITTED TO IT. THEY ARE 19+ , this is karin; they were a pretty weird person who said weird stuff around minors? if you want proof i have it i'll give everything which will soon be put into a doc for an easier way to share the info to people. "Replied on: November 28, 2026 at 12:48:37 AM
 sighh I'm sorry, ok? I REALLY promise I won't do it again. I sometimes make mistakes." <-- karin btw 
+
+<img width="440" src="https://github.com/user-attachments/assets/364eb355-bc84-4d61-8031-40f1ba3d14fa" />
+
+
+<img src="https://file.garden/asK8R4fOscgWTCmj/karinproof.png" width="310"> 
+
+Proof of them using another identity: <img src="https://file.garden/asK8R4fOscgWTCmj/Screenshot%202026-10-20%20at%207.21.24%E2%80%AFAM.png" width="200"/>
