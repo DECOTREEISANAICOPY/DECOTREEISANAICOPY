@@ -1,3 +1,11 @@
 <div align="center">
 
-evans other account but im kinda lazy, might be edited very soon
+<table>
+  <tr>
+<td align="center" valign="middle">
+      <img src="https://i.redd.it/jahla30rrx2h1.png" width="150">
+    </td>
+    <td rowspan="2" align="center">
+      <img src="https://file.garden/asK8R4fOscgWTCmj/Glider.png" width="180">
+    </td>
+  </tr>
