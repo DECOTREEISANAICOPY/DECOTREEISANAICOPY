@@ -33,5 +33,5 @@ sighh I'm sorry, ok? I REALLY promise I won't do it again. I sometimes make mist
 
 Proof of them using another identity: <img src="https://file.garden/asK8R4fOscgWTCmj/Screenshot%202026-10-20%20at%207.21.24%E2%80%AFAM.png" width="200"/> <img width="150" src="https://github.com/user-attachments/assets/0440ada6-0de2-4f40-8baf-97bbaeebb01f" /> <img width="150" src="https://file.garden/asK8R4fOscgWTCmj/Screenshot%202026-10-20%20at%207.31.23%E2%80%AFAM.png"/>
 
-Things that Karin does: Repeated Wallpaper ATAS, same dni format with kidshippers as their dni, emojis at the first letter of their pt names. These username formats "ExampleHere" or for the discord "personafromfandom" or "someanimalcharacterfromfandom" now these are just examples not actual usersnames its just something i seen since they changed their identity over 4 times?
+Things that Karin does: Repeated Wallpaper ATAS, same dni format with kidshippers as their dni, emojis at the first letter of their pt names. These username formats "ExampleTheHere" or for the discord "personafromfandom" or "someanimalcharacterfromfandom" now these are just examples not actual usersnames its just something i seen since they changed their identity over 4 times? 
 
