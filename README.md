@@ -17,7 +17,7 @@
  <details>
 <summary> (read)</summary>
    
-<sub>DNI to anyone whos w/ or want to be TimmyMcNaughton's friend because i seriously can't, why is it now you write something in your github the moment they "finally admit to it" when you were aware of the account? Everyone in FFR knew but Vassago btw, your disgusting still and you only finally realize it the moment you needed proof on your side despite the accounts being the same. i get a shitty apology that you used a vpn to contact me with, when i have you on my dni and does NOT want to interact at ALL. Once timmy comes back on Pony Town please block them, i'm glad they've healed but the things they supported and did was still disgusting even if they don't want to be involved with it; they still did and did these bad things sooo.. 
+<sub>DNI to anyone whos w/ or want to be TimmyMcNaughton's friend because i seriously can't, why is it now you write something in your github the moment they "finally admit to it" when you were aware of the account? Everyone in FFR knew but Vassago btw, your disgusting still and you only finally realize it the moment you needed proof on your side despite the accounts being the same. i get a shitty apology that you used a vpn to contact me with, when i have you on my dni and does NOT want to interact at ALL. Once timmy comes back on Pony Town please block them, i'm glad they've healed but the things they supported and did was still disgusting even if they don't want to be involved with it; they still did and did these bad things sooo.. TO add on you keep on getting into shit u shouldnt like please fucking stop getting into shit u shouldnt when u should be on a pt break and GITHUB break because u cant get ur mittens off of drama 
 
 
 
