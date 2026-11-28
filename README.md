@@ -13,3 +13,13 @@
       <img src="https://file.garden/asK8R4fOscgWTCmj/Glider.png" width="180">
     </td>
   </tr>
+
+ <details>
+<summary> (read)</summary>
+   
+<sub>DNI to anyone whos w/ or want to be TimmyMcNaughton's friend because i seriously can't, why is it now you write something in your github the moment they "finally admit to it" when you were aware of the account? Everyone in FFR knew but Vassago btw, your disgusting still and you only finally realize it the moment you needed proof on your side despite the accounts being the same. i get a shitty apology that you used a vpn to contact me with, when i have you on my dni and does NOT want to interact at ALL. Once timmy comes back on Pony Town please block them, i'm glad they've healed but the things they supported and did was still disgusting even if they don't want to be involved with it; they still did and did these bad things sooo.. 
+
+- - -
+
+<sub>DNI to anyone whos friends w/ Pupycorn, i AM THE MINOR FRIEND THEY HAD A CRUSH ON AND ADMITTED TO IT. THEY ARE 19+ , this is karin; they were a pretty weird person who said weird stuff around minors? if you want proof i have it i'll give everything which will soon be put into a doc for an easier way to share the info to people. "Replied on: November 28, 2026 at 12:48:37 AM
+sighh I'm sorry, ok? I REALLY promise I won't do it again. I sometimes make mistakes." <-- karin btw 
