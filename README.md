@@ -7,10 +7,10 @@
 <table>
   <tr>
 <td align="center" valign="middle">
-      <img src="https://i.redd.it/jahla30rrx2h1.png" width="150">
+      <img src="https://i.redd.it/jahla30rrx2h1.png" width="150"> me
     </td>
     <td rowspan="2" align="center">
-      <img src="https://file.garden/asK8R4fOscgWTCmj/Glider.png" width="180">
+      <img src="https://file.garden/asK8R4fOscgWTCmj/Glider.png" width="180"> gordon
     </td>
   </tr>
 
