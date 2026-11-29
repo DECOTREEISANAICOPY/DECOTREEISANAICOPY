@@ -87,3 +87,5 @@ next one clips from [popfetti](https://github.com/popfetti) and their buddy [dol
 
 
 19:35[shuri mcflurry] into ur bed right?
+
+see not only do u ruin your reputation over one person mocking ur dni which is silly and easy to get over like seriously it's like??? not that serious to stalk someone over that; you double down on it so nice of you to show that your really immature and have the sensitivity turned on to the max over one person
