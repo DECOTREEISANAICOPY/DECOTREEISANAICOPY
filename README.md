@@ -88,7 +88,7 @@ next one clips from [popfetti](https://github.com/popfetti) and their buddy [dol
 
 19:35[shuri mcflurry] into ur bed right?
 
-see not only do u ruin your reputation over one person mocking ur dni which is silly and easy to get over like seriously it's like??? not that serious to stalk someone over that; you double down on it so nice of you to show that your really immature and have the sensitivity turned on to the max over one person sometimes pt players js like to lie too ; also how the fuck are u gonna mock domo when u were friends and defended with a nzi dont even play bsfr ;-;
+see not only do u ruin your reputation over one person mocking ur dni which is silly and easy to get over like seriously it's like??? not that serious to stalk someone over that; you double down on it so nice of you to show that your really immature and have the sensitivity turned on to the max over one person sometimes pt players js like to lie too ; also how the fuck are u gonna mock domo when u were friends and defended with a nzi dont even play bsfr and was friends/ in contact with kitdere who also posted our skins on Pinterest and used it as blackmail ;-;
 
 20:06[shuri mcflurry] finding domo = alt acc
 
