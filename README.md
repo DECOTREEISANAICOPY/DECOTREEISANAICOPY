@@ -41,3 +41,21 @@ Proof of them using another identity: <img src="https://file.garden/asK8R4fOscgW
 
 Things that Karin does: Repeated Wallpaper ATAS, same dni format with kidshippers as their dni, emojis at the first letter of their pt names. These username formats "ExampleTheHere" or for the discord "personafromfandom" or "someanimalcharacterfromfandom" now these are just examples not actual usersnames its just something i seen since they changed their identity over 4 times? 
 
+- - - 
+next one clips from [popfetti](https://github.com/popfetti) and their buddy [dolly](https://github.com/chocopawsz)
+
+21:30[*] me wen i call ppl crackrs after evry inconvenience
+16:31[hi domo~~] UR MILK IS FLOUR
+16:33[offtbs] OMG YES MOR PROOF
+16:42[offtbs] mi wen i hop off bc spawn tew annoying~~ ;-;
+19:28[domo done lost her dang mind] SIGNING ATAS ONLY FOR A GUUD CAUSE
+19:30[domo done lost her dang mind] mi wen i ask 4 help
+19:32[boom blox] Me when i'm being delusional ;-;
+19:34[shuri mcflurry] #grrdomondays
+19:34[shuri mcflurry] weve camehere to appreciate domo
+19:34[shuri mcflurry] you have stand out today
+19:34[shuri mcflurry] and i appreciate it
+19:35[shuri mcflurry] come unblock me for a trophy
+19:35[shuri mcflurry] jump in the bed
+19:35[shuri mcflurry] sweet dreams~
+19:35[shuri mcflurry] into ur bed right?
