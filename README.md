@@ -88,6 +88,67 @@ next one clips from [popfetti](https://github.com/popfetti) and their buddy [dol
 
 19:35[shuri mcflurry] into ur bed right?
 
+
+20:20[shuri mcflurry] me wen i mock someones bio but mi le bio has Pony Town's Coal kin so we are on le same page
+
+
+20:20[shuri mcflurry] official to da trash~
+
+
+20:20[shuri mcflurry] does dat show how stinki u are~
+
+
+20:21[shuri mcflurry] me wen le nzi follows mi~
+
+
+20:21[shuri mcflurry] me wen more proof~
+
+
+[shuri mcflurry] me wen ma friends dont respon to ma clip so i hav to boop them bc lil ol me gets no attention @ hom ;-;
+
+
+20:22[shuri mcflurry] ;-; its nawt nice to lie~~
+
+
+20:22[shuri mcflurry] me wen i spendnmy last savings for tier 4 in a pony game~
+
+
+20:23[shuri mcflurry] how am i stinki~~ but she has 5000+ hrs on da game~~
+
+
+20:23[shuri mcflurry] oh god she stinks
+
+
+20:23[shuri mcflurry] COVA YA NOSE
+
+
+20:24[shuri mcflurry] me wen i flex le toothpick~
+
+
+20:24[shuri mcflurry] use it for ur teeth instead of ya leg
+
+
+20:24[shuri mcflurry] LMAO
+
+
+20:24[shuri mcflurry] spinach stuck between them chompas~
+
+
+20:24[shuri mcflurry] so the funk has been building up i see~~
+
+
+20:25[shuri mcflurry] oooo nice to know~~
+
+
+20:25[shuri mcflurry] ;-;
+
+
+20:25[shuri mcflurry] me wen i need to shutup~
+
+
+20:25[shuri mcflurry] me when they nawt acknowledging mi~~
+
+
 see not only do u ruin your reputation over one person mocking ur dni which is silly and easy to get over like seriously it's like??? not that serious to stalk someone over that; you double down on it so nice of you to show that your really immature and have the sensitivity turned on to the max over one person sometimes pt players js like to lie too ; also how the fuck are u gonna mock domo when u were friends and defended with a nzi dont even play bsfr and was friends/ in contact with kitdere who also posted our skins on Pinterest and used it as blackmail ;-;
 
 20:06[shuri mcflurry] finding domo = alt acc
