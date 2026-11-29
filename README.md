@@ -149,6 +149,30 @@ next one clips from [popfetti](https://github.com/popfetti) and their buddy [dol
 20:25[shuri mcflurry] me when they nawt acknowledging mi~~
 
 
+20:26[shuri mcflurry] mi wen i cri to mi friens for le help~
+
+
+20:27[shuri mcflurry] mi wen i delete ata messages to not be told da truff~
+
+
+20:28[shuri mcflurry] me wen i switch le topic up ~
+
+
+20:29[shuri mcflurry] sorry da game died hunni~
+
+
+20:29[shuri mcflurry] Account creation date 18th November 2026
+
+
+20:32[shuri mcflurry] what parents~~
+
+
+[shuri mcflurry] whats ur big age coolkid~
+
+
+
+
+
 see not only do u ruin your reputation over one person mocking ur dni which is silly and easy to get over like seriously it's like??? not that serious to stalk someone over that; you double down on it so nice of you to show that your really immature and have the sensitivity turned on to the max over one person sometimes pt players js like to lie too ; also how the fuck are u gonna mock domo when u were friends and defended with a nzi dont even play bsfr and was friends/ in contact with kitdere who also posted our skins on Pinterest and used it as blackmail ;-;
 
 20:06[shuri mcflurry] finding domo = alt acc
