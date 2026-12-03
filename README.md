@@ -9,7 +9,8 @@ Hello, i'm Evan and i'm here to spread awareness of anyone using this website!
 ##     EXAMPLES OF THE AI USAGE BEING USED IN THEIR WEBSITE.
 
 - 
-     <img width="150"  src="https://github.com/user-attachments/assets/abc7916b-3b83-4fec-a4b1-8c32c5c0eaf6" />  <img width="78"  src="https://github.com/user-attachments/assets/0952b978-4f07-492f-af95-013f6872daf2" /> <img width="150" src="https://github.com/user-attachments/assets/0e3f86bd-fa67-4f44-b1b1-27b89f360fae" /> <img width="350"  src="https://github.com/user-attachments/assets/5b098105-7e73-4225-b975-9e70d567dc24" />
+     <img width="150"  src="https://github.com/user-attachments/assets/abc7916b-3b83-4fec-a4b1-8c32c5c0eaf6" />  <img width="78"  src="https://github.com/user-attachments/assets/0952b978-4f07-492f-af95-013f6872daf2" /> <img width="150" src="https://github.com/user-attachments/assets/0e3f86bd-fa67-4f44-b1b1-27b89f360fae" /> <img width="350"  src="https://github.com/user-attachments/assets/5b098105-7e73-4225-b975-9e70d567dc24" /> <img width="210" src="https://github.com/user-attachments/assets/181814b4-159d-4629-846a-a54d721530a4" />
+
 - - -
 FOURTH PICTURE SHOWS AN AI INTERACTIVE LINK !!!!! 
 
