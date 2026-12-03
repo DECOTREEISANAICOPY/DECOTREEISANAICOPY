@@ -5,6 +5,7 @@ Hello, i'm Evan and i'm here to spread awareness of anyone using this website!
 
 
   1. What is DecoMyTree? It is an website that uses ai for its backgrounds and images/"art" and being possibly fully vibecoded. How can you tell?  Most of it's backgrounds consists of hyperrealistic details that AI naturally consumes. AI is mostly trained ON realistic art. Most of the art used on DECO looks off and too wonky; and consumes of using too many gradients, empty imgs code and etc]
+  2. It ripped off some an orginal website named Color my Tree! Color my Tree, is an entirely funded project, which has been existing since 2021. They made a post about it themselves comparing the app to their own website.
 
 ##     EXAMPLES OF THE AI USAGE BEING USED IN THEIR WEBSITE.
 
