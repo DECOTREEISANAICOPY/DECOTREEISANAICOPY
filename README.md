@@ -4,7 +4,7 @@ Hello, i'm Evan and i'm here to spread awareness of anyone using this website!
   [Decomytree](https://decomytree.net)
 
 
-  1. What is DecoMyTree? It is an website that uses ai for its backgrounds and images/"art" and being possibly fully vibecoded. How can you tell?  Most of it's backgrounds consists of hyperrealistic details that AI naturally consumes. AI is mostly trained ON realistic art.
+  1. What is DecoMyTree? It is an website that uses ai for its backgrounds and images/"art" and being possibly fully vibecoded. How can you tell?  Most of it's backgrounds consists of hyperrealistic details that AI naturally consumes. AI is mostly trained ON realistic art. Most of the art used on DECO looks off and too wonky; and consumes of using too many gradients, empty imgs code and etc]
 
 ##     EXAMPLES OF THE AI USAGE BEING USED IN THEIR WEBSITE.
 
@@ -39,7 +39,7 @@ Which i know the yt channels are different but i have no idea if theres an app v
 
 1. Use the non-ai version that has been existing for years: [Color My Tree!](https://colormytree.me)
 2. Spread this info to anyone using DECOMYTREE, It's best that we use actual human made websites; AI sucks and it doesn't deserve a place in art, coding or even anywhere.
-3. If you don't trust me find AI coding detectors made by actual humans. Which is very small but i'm sure u can find some. or Ask people, you can always look at ai backgrounds, art (not generate it but look at what ai people has already made) and Compare it, as down to code. Compare and Contrast!
+3. If you don't trust me find AI coding detectors made by actual humans. Which is very small but i'm sure u can find some. or Ask people, you can always look at ai backgrounds, art (not generate it but look at what ai people has already made) and Compare it, as down to code. Compare and Contrast! (i don't recommend using a code detector though, this is only if you choose to)
 4. Spread my GITHUB wide, to show. Others as proof :)
 
 5. Well this one is optional but if u wanna thank me color my tree perhaps: [My ColorMyTree](https://colormytree.me/2026/01M8VX0Z14GX3G0KTAYRCSKQRN)
